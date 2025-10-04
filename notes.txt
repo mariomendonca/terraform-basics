@@ -1,0 +1,13 @@
+🔗 Como tudo se conecta
+
+1. main.tf configura o ambiente (Terraform + AWS).
+
+2. variables.tf define parâmetros que você pode trocar facilmente.
+
+3. iam.tf cria a permissão que a Lambda vai usar.
+
+4. lambda/handler.py é o código real da Lambda.
+
+5. lambda.tf empacota esse código e cria o recurso na AWS.
+
+6. outputs.tf mostra no terminal o que foi criado.
